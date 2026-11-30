@@ -49,6 +49,7 @@ Traditional search engines often return generic, SEO-optimized travel blogs. Mod
 
 ### Entry Readiness & Local Setup
 *   **[YouChina](https://you-china.com/en/checklist)** - Free pre-trip checklists for China covering entry, transit, payment setup, connectivity, airports, and essential apps.
+*   **[Passport Roam](https://passportroam.com/)** - Free map-first passport and visa reference covering 199 passports and 198 destinations, with dated snapshots.
 
 ### AI research tool / startup idea validation / founder tools
 *   **[IdeaHunter](https://ideahunter.today)** - IdeaHunter helps solo founders find demand-backed app and micro-SaaS ideas using public signals, buyer pain, market evidence, MVP scope, and monetization paths.
