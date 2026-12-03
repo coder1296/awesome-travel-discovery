@@ -35,9 +35,11 @@ Traditional search engines often return generic, SEO-optimized travel blogs. Mod
 *   **Google My Maps** - Best for custom pin drops, though it lacks an aesthetic discovery interface.
 *   **[Discover Alone](https://discoveralone.com/)** - Free map of overlooked places across Ireland and Britain, with linked local guides and Explorer Tom's stories and tips on the places he has written up.
 *   **[NomadSwipe](https://nomadswipe.com)** - Swipe through real places in a city, save the ones you like, see them on a map and build a trip. Android app.
+*   **[OpenMapp](https://www.openmapp.com)** - Free map of 1,366 US Brazilian jiu-jitsu gyms with class times, open mats and visitor drop-in prices.
 
 ### Itinerary & Logistics
 *   **[WeatherChirp](https://weatherchirp.com/)** - Compare monthly climate normals and seasonal weather patterns to help choose when to travel.
+*   **[Climatch](https://climatch.co)** - Pick a city and a month and find the places with the most similar climate: temperature, rain, humidity and sunshine.
 *   **Wanderlog** - Solid for mapping out day-by-day stops sequentially.
 *   **Roadtrippers** - Ideal for vehicular route planning and roadside attractions.
 *   **[Wander China Planner](https://ordinarymantrying.com/tools/wander-china/planner.html)** - Drag-and-drop itinerary builder for 31 Chinese cities with verified opening hours, ticket prices, and metro directions. No Chinese needed.
@@ -47,9 +49,12 @@ Traditional search engines often return generic, SEO-optimized travel blogs. Mod
 *   **[Mubboo Flights](https://mubboo.flights/)** - Compare flights, hotels and car rentals, with country and city guides, tours and attraction tickets for trip planning.
 *   **[No Stairs Please](https://nostairsplease.com/)** - Searchable US and British Columbia live-music venue directory with multi-stop tour route planning, step-free accessibility details, and load-in notes.
 *   **[CheapCarRent](https://cheapcarent.com)** - Compare current car rental offers from local companies and connected partners. Public read-only MCP server for AI assistants at https://cheapcarent.com/mcp; no account or API key.
+*   **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner that generates a full guide in the browser — entry eligibility, official registers, itemised budget.
+*   **[Google Flights API](https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search)** - Apify Actor that returns Google Flights search results as JSON (prices, airlines, times and stops) for one-way, round-trip and multi-city trips.
 
 ### Entry Readiness & Local Setup
 *   **[YouChina](https://you-china.com/en/checklist)** - Free pre-trip checklists for China covering entry, transit, payment setup, connectivity, airports, and essential apps.
+*   **[Passport Roam](https://passportroam.com/)** - Free map-first passport and visa reference covering 199 passports and 198 destinations, with dated snapshots.
 
 ### AI research tool / startup idea validation / founder tools
 *   **[IdeaHunter](https://ideahunter.today)** - IdeaHunter helps solo founders find demand-backed app and micro-SaaS ideas using public signals, buyer pain, market evidence, MVP scope, and monetization paths.
