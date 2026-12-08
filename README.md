@@ -43,6 +43,7 @@ Our goal is to connect useful travel resources across:
 - **[No Stairs Please](https://nostairsplease.com/)** - Searchable US and British Columbia live-music venue directory with accessibility details and multi-stop route planning.
 - **[CheapCarRent](https://cheapcarent.com)** - Compare current car rental offers from local companies and connected partners. Public read-only [MCP server](https://cheapcarent.com/mcp) for AI assistants; no account or API key required.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner that generates a full guide in the browser, including entry eligibility, official registers, and itemised budgets.
+- **[RouteMarket](https://routemarket.io/en/)** - Paste a trip plan from an AI chat or a blog and get a day-by-day route on a map with visit times, opening hours and walking minutes between stops.
 
 ## ✈️ Flights, Transportation & Travel Data
 
