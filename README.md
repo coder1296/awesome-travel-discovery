@@ -38,6 +38,7 @@ Our goal is to connect useful travel resources across:
 - **[Wander China Planner](https://ordinarymantrying.com/tools/wander-china/planner.html)** - Drag-and-drop itinerary builder for 31 Chinese cities with verified opening hours, ticket prices, and metro directions.
 - **[chinamapbook](https://chinamapbook.com/)** - Free map-based China trip planning with PDF exports and Chinese place names for offline use.
 - **[Ask-China Rail Station Finder](https://askcn.asia/guides/china-train-travel-guide/)** - Compare nearby Chinese railway station names in English and Chinese.
+- **[China Bullet Train Network Planner](https://chinatrippackages.com/tools/china-bullet-train-network-planner/)** - Compare high-speed rail corridors, stations and seat classes for trip planning. Free, no signup.
 - **[PlaceCall](https://voygr.tech/placecall/)** - AI agent that calls US hotels, restaurants, tour operators, and other businesses for reservations and inquiries.
 - **[Mubboo Flights](https://mubboo.flights/)** - Compare flights, hotels, and car rentals, with destination guides, tours, and attraction tickets.
 - **[No Stairs Please](https://nostairsplease.com/)** - Searchable US and British Columbia live-music venue directory with accessibility details and multi-stop route planning.
@@ -59,6 +60,7 @@ Our goal is to connect useful travel resources across:
 
 - **[YouChina](https://you-china.com/en/checklist)** - Free pre-trip China checklists covering entry, transit, payments, connectivity, airports, and essential apps.
 - **[Passport Roam](https://passportroam.com/)** - Map-first passport and visa reference covering 199 passports and 198 destinations, with dated snapshots.
+- **[240-Hour Visa-Free Transit Checker](https://chinatrippackages.com/tools/visa-free-240h-checker/)** - Check 240-hour visa-free transit eligibility by passport, route and travel times. Free, no signup.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner with entry eligibility and travel preparation information.
 
 ## 🤖 AI, APIs, Automation & Travel Intelligence
