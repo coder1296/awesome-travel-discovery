@@ -45,6 +45,7 @@ Our goal is to connect useful travel resources across:
 - **[CheapCarRent](https://cheapcarent.com)** - Compare current car rental offers from local companies and connected partners. Public read-only [MCP server](https://cheapcarent.com/mcp) for AI assistants; no account or API key required.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner that generates a full guide in the browser, including entry eligibility, official registers, and itemised budgets.
 - **[RouteMarket](https://routemarket.io/en/)** - Paste a trip plan from an AI chat or a blog and get a day-by-day route on a map with visit times, opening hours and walking minutes between stops.
+- **[NomadicWade Travel Tools](https://nomadicwade.com/tools)** - 15 free browser-based travel planning tools (carry-on bag fit checker, where-next finder, visa checker, cost calculator, tipping guide, plug lookup) plus 43 travel and destination cost guides.
 
 ## ✈️ Flights, Transportation & Travel Data
 
@@ -63,6 +64,7 @@ Our goal is to connect useful travel resources across:
 - **[Passport Roam](https://passportroam.com/)** - Map-first passport and visa reference covering 199 passports and 198 destinations, with dated snapshots.
 - **[240-Hour Visa-Free Transit Checker](https://chinatrippackages.com/tools/visa-free-240h-checker/)** - Check 240-hour visa-free transit eligibility by passport, route and travel times. Free, no signup.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner with entry eligibility and travel preparation information.
+- **[NomadicWade Criminal Record Entry Checker](https://nomadicwade.com/criminal-record-entry-checker)** - Free browser tool that checks destination entry rules for travelers with a past DUI or criminal record.
 
 ## 🤖 AI, APIs, Automation & Travel Intelligence
 
