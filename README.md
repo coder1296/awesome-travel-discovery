@@ -45,6 +45,7 @@ Our goal is to connect useful travel resources across:
 - **[CheapCarRent](https://cheapcarent.com)** - Compare current car rental offers from local companies and connected partners. Public read-only [MCP server](https://cheapcarent.com/mcp) for AI assistants; no account or API key required.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner that generates a full guide in the browser, including entry eligibility, official registers, and itemised budgets.
 - **[RouteMarket](https://routemarket.io/en/)** - Paste a trip plan from an AI chat or a blog and get a day-by-day route on a map with visit times, opening hours and walking minutes between stops.
+- **[Japan Konbini Tea Pocket Guide](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** - Free CC BY 4.0 offline phone lock-screen cheat sheet, 1-page printable pocket card PDF, and 13-bottle CSV/JSON reference for decoding Japanese convenience-store and vending-machine bottled tea kanji (companion guide at [prefecturestea.com](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)).
 
 ## ✈️ Flights, Transportation & Travel Data
 
