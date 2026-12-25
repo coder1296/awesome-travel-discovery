@@ -45,6 +45,7 @@ Our goal is to connect useful travel resources across:
 - **[CheapCarRent](https://cheapcarent.com)** - Compare current car rental offers from local companies and connected partners. Public read-only [MCP server](https://cheapcarent.com/mcp) for AI assistants; no account or API key required.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner that generates a full guide in the browser, including entry eligibility, official registers, and itemised budgets.
 - **[RouteMarket](https://routemarket.io/en/)** - Paste a trip plan from an AI chat or a blog and get a day-by-day route on a map with visit times, opening hours and walking minutes between stops.
+- **[Google Hotels Search Scraper (Apify)](https://apify.com/johnvc/google-hotels-search-scraper)** - Unofficial Google Hotels search that returns hotels and vacation rentals for a destination and dates as JSON, with nightly prices, ratings, amenities, and booking options.
 
 ## ✈️ Flights, Transportation & Travel Data
 
