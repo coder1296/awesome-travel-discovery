@@ -63,6 +63,7 @@ Our goal is to connect useful travel resources across:
 - **[Passport Roam](https://passportroam.com/)** - Map-first passport and visa reference covering 199 passports and 198 destinations, with dated snapshots.
 - **[240-Hour Visa-Free Transit Checker](https://chinatrippackages.com/tools/visa-free-240h-checker/)** - Check 240-hour visa-free transit eligibility by passport, route and travel times. Free, no signup.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner with entry eligibility and travel preparation information.
+- **[Does It Work In](https://doesitworkin.com)** - Verified on-the-ground compatibility guides for travel eSIMs, VPNs, Alipay and WeChat Pay with foreign cards, transit IC cards, navigation apps and AI tools across China, Japan, South Korea, Taiwan, Southeast Asia and Europe, with pre-departure setup steps.
 
 ## 🤖 AI, APIs, Automation & Travel Intelligence
 
