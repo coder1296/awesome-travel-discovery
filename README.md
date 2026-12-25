@@ -46,6 +46,7 @@ Our goal is to connect useful travel resources across:
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner that generates a full guide in the browser, including entry eligibility, official registers, and itemised budgets.
 - **[RouteMarket](https://routemarket.io/en/)** - Paste a trip plan from an AI chat or a blog and get a day-by-day route on a map with visit times, opening hours and walking minutes between stops.
 - **[Japan Konbini Tea Pocket Guide](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** - Free CC BY 4.0 offline phone lock-screen cheat sheet, 1-page printable pocket card PDF, and 13-bottle CSV/JSON reference for decoding Japanese convenience-store and vending-machine bottled tea kanji (companion guide at [prefecturestea.com](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)).
+- **[Google Hotels Search Scraper (Apify)](https://apify.com/johnvc/google-hotels-search-scraper)** - Unofficial Google Hotels search that returns hotels and vacation rentals for a destination and dates as JSON, with nightly prices, ratings, amenities, and booking options.
 
 ## ✈️ Flights, Transportation & Travel Data
 
@@ -64,6 +65,7 @@ Our goal is to connect useful travel resources across:
 - **[Passport Roam](https://passportroam.com/)** - Map-first passport and visa reference covering 199 passports and 198 destinations, with dated snapshots.
 - **[240-Hour Visa-Free Transit Checker](https://chinatrippackages.com/tools/visa-free-240h-checker/)** - Check 240-hour visa-free transit eligibility by passport, route and travel times. Free, no signup.
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner with entry eligibility and travel preparation information.
+- **[Does It Work In](https://doesitworkin.com)** - Verified on-the-ground compatibility guides for travel eSIMs, VPNs, Alipay and WeChat Pay with foreign cards, transit IC cards, navigation apps and AI tools across China, Japan, South Korea, Taiwan, Southeast Asia and Europe, with pre-departure setup steps.
 
 ## 🤖 AI, APIs, Automation & Travel Intelligence
 
