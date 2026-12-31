@@ -48,6 +48,8 @@ Our goal is to connect useful travel resources across:
 - **[NomadicWade Travel Tools](https://nomadicwade.com/tools)** - 15 free browser-based travel planning tools (carry-on bag fit checker, where-next finder, visa checker, cost calculator, tipping guide, plug lookup) plus 43 travel and destination cost guides.
 - **[Japan Konbini Tea Pocket Guide](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** - Free CC BY 4.0 offline phone lock-screen cheat sheet, 1-page printable pocket card PDF, and 13-bottle CSV/JSON reference for decoding Japanese convenience-store and vending-machine bottled tea kanji (companion guide at [prefecturestea.com](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)).
 - **[Google Hotels Search Scraper (Apify)](https://apify.com/johnvc/google-hotels-search-scraper)** - Unofficial Google Hotels search that returns hotels and vacation rentals for a destination and dates as JSON, with nightly prices, ratings, amenities, and booking options.
+- **[TripShelf](https://tripshelf.pages.dev/)** - Free day-by-day travel planner for 21 countries and 73 cities, with 695 ready-made itineraries, transit times, cost estimates, booking links, and a public MCP server (7 tools) for AI assistants. No account needed; some booking links are affiliate links.
+- **[Seoul Shelf](https://seoulshelf-tools.pages.dev/)** - Free Korea trip planner covering 24 regions and 270 day-by-day courses, with transit times, cost estimates in Korean won, and links that open in Naver Map, Kakao Map, and Google Maps. Available in 9 languages, no account needed.
 
 ## ✈️ Flights, Transportation & Travel Data
 
