@@ -54,6 +54,7 @@ Our goal is to connect useful travel resources across:
 - **[Google Flights API](https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search)** - Apify Actor that returns Google Flights search results as JSON, including prices, airlines, times, and stops for one-way, round-trip, and multi-city trips.
 - **[Mubboo Flights](https://mubboo.flights/)** - Compare flights, hotels, and car rentals.
 - **[CheapCarRent](https://cheapcarent.com)** - Compare car rental offers from local companies and connected partners.
+- **[Flight Sun Tracker](https://shivammahajan.com/flight-sun-tracker/)** - Estimate which side of the cabin gets direct sun from the airports, departure time and flight duration before choosing a window seat.
 
 ## 🌦️ Climate, Weather & Best Time to Travel
 
