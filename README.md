@@ -68,6 +68,7 @@ Our goal is to connect useful travel resources across:
 - **[China Tours Local](https://chinatourslocal.com/plan)** - Free China trip planner with entry eligibility and travel preparation information.
 - **[NomadicWade Criminal Record Entry Checker](https://nomadicwade.com/criminal-record-entry-checker)** - Free browser tool that checks destination entry rules for travelers with a past DUI or criminal record.
 - **[Does It Work In](https://doesitworkin.com)** - Verified on-the-ground compatibility guides for travel eSIMs, VPNs, Alipay and WeChat Pay with foreign cards, transit IC cards, navigation apps and AI tools across China, Japan, South Korea, Taiwan, Southeast Asia and Europe, with pre-departure setup steps.
+- **[Shenzhen Trip Guide](https://shenzhentripguide.com/)** - Free English guide to Shenzhen for international visitors: Hong Kong border crossings, visa rules, WeChat/Alipay setup, eSIMs, metro and neighborhoods.
 
 ## 🤖 AI, APIs, Automation & Travel Intelligence
 
